@@ -5,6 +5,8 @@ operations work. Each check exists because an agent failed in a logged, specific
 comments name the failure, and most checks carry a replay over saved transcripts that measured how
 often they would fire before they shipped.
 
+Personal site: https://turningpoint2026.github.io/website/
+
 This repository is a cleaned subset of a private harness (32 hook scripts behind 4 wired commands,
 50 Python files and 17,632 lines in the private hook folder, a private suite of 376 passing checks at
 the 2026-11-07 change). It contains 9 hook components and 3 skills, with their tests.
